@@ -1,0 +1,15 @@
+{
+  "name": "أسواق الشمال",
+  "short_name": "أسواق الشمال",
+  "description": "اكتشف المحلات والمنتجات والعروض في أسواق الشمال",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#172b46",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
